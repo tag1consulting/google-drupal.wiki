@@ -16,7 +16,7 @@
 * Infrastructure Repository
 
 ### Product & Marketing
-* Grafana Dashboard
+* [Grafana Dashboard](http://grafana.tag1demo.tag1.io/d/teMVIdjVz/umami?orgId=1&refresh=30s&from=now-6h&to=now)
 * Demo
 * DrupalCon Pittsburgh Presentation
 * DrupalCon Lille BOF
