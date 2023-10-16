@@ -1,0 +1,20 @@
+Contractual Information
+* [SOW B -Automated Performance Testing Framework v1](https://docs.google.com/document/d/17rvhuI5T32nEwNFo0z_4q0EBeyEjVE5u7ZrMJoMkV6g/edit#heading=h.alcx0xjvuow3)
+Proposal for Phase 3
+
+
+Project Management Details
+[Biweekly team meeting notes & task tracking](https://docs.google.com/document/d/1-DP9GCp_DCYtNi0fwyE7OwFv_vKGo1Z_RAjooOuZ3_Q/edit)
+[Drupal Issues are linked to from the Github Kanban Board Issues](https://github.com/tag1consulting/google-drupal/projects/1)High Level [Project Plan & Burn](https://docs.google.com/spreadsheets/d/1JQ2i_qAcXqiawgY8Rw_1NrwEwrFK6DvZXDAC7VyU89E/edit#gid=0)
+[Project Wins](https://docs.google.com/spreadsheets/d/1JQ2i_qAcXqiawgY8Rw_1NrwEwrFK6DvZXDAC7VyU89E/edit#gid=600667577)
+[Clockify Burn Report](https://app.clockify.me/shared/6431d1f1a0cc637c40fb80ef)
+[Stakeholder List](https://docs.google.com/spreadsheets/d/1paq0RqOY3gwJ2FxeIuEzkhl-5iJKAl2jC5aVisz700g/edit#gid=0)
+
+Github Repositories
+Gander Performance Testing Framework
+Infrastructure Repository
+
+Demos
+
+Miro Board
+
