@@ -17,10 +17,11 @@
 
 ### Product & Marketing
 * [Grafana Dashboard](http://grafana.tag1demo.tag1.io/d/teMVIdjVz/umami?orgId=1&refresh=30s&from=now-6h&to=now)
-* Demo
-* DrupalCon Pittsburgh Presentation
+* [Internal Demo Oct 13, 2023](https://us02web.zoom.us/rec/play/u65Sr3y3eUvWBjaTMr0kzciFrWh-78KSNBPuDF69CySIVoR3QHXrd3M2nFm56Bovjw1bkvuZoVvyHw0.9QkmgezZQCXhXyTe?autoplay=true&startTime=1697205568000&hlMode=true)
+* [DrupalCon Pittsburgh Presentation](https://www.youtube.com/watch?v=ibu1qUaG7JI)
 * DrupalCon Lille BOF
-* Blog Post
+* [Blog Post Oct 9, 2023](https://www.tag1consulting.com/blog/gander-future-drupal-performance-and-scalability)
+[Promotional Planning](https://docs.google.com/spreadsheets/d/1miTzB-zKLkoa46t_TKTP86oVl5vX2pxmUTOtbQo4els/edit#gid=0)
 
 
 
