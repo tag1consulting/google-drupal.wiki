@@ -22,6 +22,7 @@
 * [Grafana Dashboard](http://grafana.tag1demo.tag1.io/d/teMVIdjVz/umami?orgId=1&refresh=30s&from=now-6h&to=now)
 * [Internal Demo Oct 13, 2023](https://us02web.zoom.us/rec/play/u65Sr3y3eUvWBjaTMr0kzciFrWh-78KSNBPuDF69CySIVoR3QHXrd3M2nFm56Bovjw1bkvuZoVvyHw0.9QkmgezZQCXhXyTe?autoplay=true&startTime=1697205568000&hlMode=true)
 * [Core Web Vitals Tech Report ](https://lookerstudio.google.com/u/0/reporting/55bc8fad-44c2-4280-aa0b-5f3f0cd3d2be/page/M6ZPC?params=%7B%22df46%22:%22include%25EE%2580%25800%25EE%2580%2580IN%25EE%2580%2580desktop%22,%22df44%22:%22include%25EE%2580%25800%25EE%2580%2580IN%25EE%2580%2580ALL%25EE%2580%2580WordPress%25EE%2580%2580Drupal%25EE%2580%2580Joomla%25EE%2580%2580WordPress.com%22,%22df48%22:%22include%25EE%2580%25800%25EE%2580%2580IN%25EE%2580%2580Drupal%22%7D)
+* [Gander FAQ](https://docs.google.com/document/d/1Alz50beaqmcqTo3cGFIL0XZJhKY45UpikrwdP6rQ7Wo/edit)
 
 
 ### Marketing
