@@ -11,6 +11,8 @@
 * [Clockify Burn Report](https://app.clockify.me/shared/6431d1f1a0cc637c40fb80ef)
 * [Stakeholder List](https://docs.google.com/spreadsheets/d/1paq0RqOY3gwJ2FxeIuEzkhl-5iJKAl2jC5aVisz700g/edit#gid=0)
 * [Miro Board Link: Visual Planning + Arch](https://miro.com/app/board/uXjVPg5GSvM=/?share_link_id=18481470045)
+* [Drupal Meta Issue](https://www.drupal.org/project/drupal/issues/638078)
+
 
 ### Github Repositories
 * [Performance Testing Framework CodeBase](https://github.com/tag1consulting/google-drupal)
