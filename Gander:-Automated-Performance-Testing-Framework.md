@@ -18,14 +18,16 @@
 * [Performance Testing Framework CodeBase](https://github.com/tag1consulting/google-drupal)
 * [Infrastructure Repository](https://github.com/tag1consulting/google-drupal-performance-infra)
 
-### Product & Marketing
+### Product
 * [Grafana Dashboard](http://grafana.tag1demo.tag1.io/d/teMVIdjVz/umami?orgId=1&refresh=30s&from=now-6h&to=now)
 * [Internal Demo Oct 13, 2023](https://us02web.zoom.us/rec/play/u65Sr3y3eUvWBjaTMr0kzciFrWh-78KSNBPuDF69CySIVoR3QHXrd3M2nFm56Bovjw1bkvuZoVvyHw0.9QkmgezZQCXhXyTe?autoplay=true&startTime=1697205568000&hlMode=true)
-* [DrupalCon Pittsburgh Presentation](https://www.youtube.com/watch?v=ibu1qUaG7JI)
+* [Core Web Vitals Tech Report ](https://lookerstudio.google.com/u/0/reporting/55bc8fad-44c2-4280-aa0b-5f3f0cd3d2be/page/M6ZPC?params=%7B%22df46%22:%22include%25EE%2580%25800%25EE%2580%2580IN%25EE%2580%2580desktop%22,%22df44%22:%22include%25EE%2580%25800%25EE%2580%2580IN%25EE%2580%2580ALL%25EE%2580%2580WordPress%25EE%2580%2580Drupal%25EE%2580%2580Joomla%25EE%2580%2580WordPress.com%22,%22df48%22:%22include%25EE%2580%25800%25EE%2580%2580IN%25EE%2580%2580Drupal%22%7D)
+
+
+### Marketing
+* [DrupalCon Pittsburgh June 2023 Presentation](https://www.youtube.com/watch?v=ibu1qUaG7JI)
 * [DrupalCon Lille Oct 2023 Birds of a Feather: Revolutionizing Drupal with Automated Performance Testing: A Deep Dive into Gander, the New Framework](https://events.drupal.org/lille2023/session/revolutionizing-drupal-automated-performance-testing-deep-dive-gander-new)
 * [Tag 1 Blog Post Oct 9, 2023](https://www.tag1consulting.com/blog/gander-future-drupal-performance-and-scalability)
 [Promotional Planning](https://docs.google.com/spreadsheets/d/1miTzB-zKLkoa46t_TKTP86oVl5vX2pxmUTOtbQo4els/edit#gid=0)
-* [Core Web Vitals Tech Report ](https://lookerstudio.google.com/u/0/reporting/55bc8fad-44c2-4280-aa0b-5f3f0cd3d2be/page/M6ZPC?params=%7B%22df46%22:%22include%25EE%2580%25800%25EE%2580%2580IN%25EE%2580%2580desktop%22,%22df44%22:%22include%25EE%2580%25800%25EE%2580%2580IN%25EE%2580%2580ALL%25EE%2580%2580WordPress%25EE%2580%2580Drupal%25EE%2580%2580Joomla%25EE%2580%2580WordPress.com%22,%22df48%22:%22include%25EE%2580%25800%25EE%2580%2580IN%25EE%2580%2580Drupal%22%7D)
-
 
 
