@@ -5,7 +5,7 @@
 
 ### Project Management Details
 * [Biweekly team meeting notes & task tracking](https://docs.google.com/document/d/1-DP9GCp_DCYtNi0fwyE7OwFv_vKGo1Z_RAjooOuZ3_Q/edit)
-* [Drupal Issues are linked to from the Github Kanban Board Issues](https://github.com/tag1consulting/google-drupal/projects/1) 
+* [Drupal Issues via Kanban Board](https://github.com/tag1consulting/google-drupal/projects/1) 
 * [High Level Project Plan & Burn](https://docs.google.com/spreadsheets/d/1JQ2i_qAcXqiawgY8Rw_1NrwEwrFK6DvZXDAC7VyU89E/edit#gid=0)
 * [Project Wins](https://docs.google.com/spreadsheets/d/1JQ2i_qAcXqiawgY8Rw_1NrwEwrFK6DvZXDAC7VyU89E/edit#gid=600667577)
 * [Clockify Burn Report](https://app.clockify.me/shared/6431d1f1a0cc637c40fb80ef)
