@@ -30,6 +30,7 @@
 * [Gander Promotional Planning](https://docs.google.com/spreadsheets/d/1miTzB-zKLkoa46t_TKTP86oVl5vX2pxmUTOtbQo4els/edit#gid=0)
 * [DrupalCon Pittsburgh June 2023 Presentation](https://www.youtube.com/watch?v=ibu1qUaG7JI)
 * [DrupalCon Lille Oct 2023 Birds of a Feather: Revolutionizing Drupal with Automated Performance Testing: A Deep Dive into Gander, the New Framework](https://events.drupal.org/lille2023/session/revolutionizing-drupal-automated-performance-testing-deep-dive-gander-new)
+* > [DrupalCon Lille BoF Slides](https://docs.google.com/presentation/d/1UIBqRVmXOqPC-nZyKIsZTAs4SbPnprIvn5luY62TDTk/edit#slide=id.g24a4363787a_3_68)
 * [Tag 1 Blog Post Oct 9, 2023](https://www.tag1consulting.com/blog/gander-future-drupal-performance-and-scalability)
 * [Promotional Planning](https://docs.google.com/spreadsheets/d/1miTzB-zKLkoa46t_TKTP86oVl5vX2pxmUTOtbQo4els/edit#gid=0)
 
