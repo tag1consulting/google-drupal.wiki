@@ -1,5 +1,8 @@
 ### Contractual Information
+Phase 1
 * [SOW B -Automated Performance Testing Framework v1](https://docs.google.com/document/d/17rvhuI5T32nEwNFo0z_4q0EBeyEjVE5u7ZrMJoMkV6g/edit#heading=h.alcx0xjvuow3)
+
+Phase 2
 * [Estimates for SOW C](https://docs.google.com/spreadsheets/d/1lEaGHG-6dkpXpLxDGOJ7-fEzHtQt_MtYux3CPEekuIE/edit#gid=372115685)
 * [SOW C](https://docs.google.com/document/d/18KkARFhPusjNVmNP_f6Bs1GAMCmQM9HWlyT1RSwHHLk/edit#heading=h.sycze2hjzll5)
 * [Google Open Source CMS Fund --Approved Phase 2 (SoW-C)](https://opencollective.com/google-open-source-cms-fund/expenses/169861)
